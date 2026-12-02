@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --violet: #450163;
+    --dark-grey: #3F3E3E;
+    --plain-white: #FFFFFF;
+    
+}
+body{
+    --font-family: "Inter", sans-serif;
+}
+
+.navbar-brand{
+    color: var(--violet);
+    font-weight: 600;
+    font-size: 32px;
+    
+}
+.nav-words{
+    font-weight: 400;
+    font-size: 17px;
+    color: var(--dark-grey);
+}
+nav{
+    background-color: var(--plain-white);
+}
