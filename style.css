@@ -4,10 +4,11 @@
     --violet: #450163;
     --dark-grey: #3F3E3E;
     --plain-white: #FFFFFF;
+    --light-grey: #F3EFFA;
     
 }
 body{
-    --font-family: "Inter", sans-serif;
+    font-family: "Inter", sans-serif;
 }
 
 .navbar-brand{
@@ -16,11 +17,15 @@ body{
     font-size: 32px;
     
 }
-.nav-words{
-    font-weight: 400;
-    font-size: 17px;
+nav ul{
     color: var(--dark-grey);
+    font-size: 17px;
+    font-weight: 400;
+
 }
 nav{
     background-color: var(--plain-white);
+}
+header{
+    background-color: var(--light-grey);
 }
